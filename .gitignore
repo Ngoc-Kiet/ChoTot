@@ -1,0 +1,22 @@
+.gradle
+
+bin
+
+/Reports
+
+Libs
+
+output
+
+!output/.gitkeep
+build
+
+.classpath
+
+.project
+
+.cache
+
+Data Files/Pictures/Current
+Test Listeners
+settings/internal

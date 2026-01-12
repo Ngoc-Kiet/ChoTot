@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Search</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>4c90ec97-d1c5-4afb-b6b3-5eeb10fc9e20</testSuiteGuid>
+   <testCaseLink>
+      <guid>34e7479a-af83-471a-bc74-995cb437c9d6</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <iterationNameVariable>
+         <defaultValue>''</defaultValue>
+         <description></description>
+         <id>ae7fc750-1b29-47eb-a2e1-2b300abe29e9</id>
+         <masked>false</masked>
+         <name>testCase</name>
+      </iterationNameVariable>
+      <testCaseId>Test Cases/Web/Search</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>06de2a8d-2b06-4597-aab7-36cff4b35d8a</id>
+         <iterationEntity>
+            <iterationType>RANGE</iterationType>
+            <value>1-1</value>
+         </iterationEntity>
+         <testDataId>Data Files/Search/search</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>06de2a8d-2b06-4597-aab7-36cff4b35d8a</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>expectedURL</value>
+         <variableId>1df1024a-e407-4603-9505-ae3b97790349</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>06de2a8d-2b06-4597-aab7-36cff4b35d8a</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>keywords</value>
+         <variableId>d3c59cd6-021c-4f2d-ba67-e8d514f6037b</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>ae7fc750-1b29-47eb-a2e1-2b300abe29e9</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

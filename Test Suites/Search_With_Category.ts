@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Search_With_Category</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>1796bc42-7bad-4099-96b6-a4b85d5d18f6</testSuiteGuid>
+   <testCaseLink>
+      <guid>d6d29732-9828-4c7e-b67f-ced82a1478c9</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Web/Search_With_Click_Name</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>c0d33bf1-b6ed-4b89-a1fe-8f9ce099c1d1</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Search/ClickCategorySearch</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>c0d33bf1-b6ed-4b89-a1fe-8f9ce099c1d1</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>expectedURL</value>
+         <variableId>43d7de46-6190-4964-aaca-5b2385bd673d</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>c0d33bf1-b6ed-4b89-a1fe-8f9ce099c1d1</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>keywords</value>
+         <variableId>13766719-4f05-41f5-9db1-a3e298eefe6c</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>c0d33bf1-b6ed-4b89-a1fe-8f9ce099c1d1</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>testCase</value>
+         <variableId>0d952586-b7d6-4322-9382-388be13e34b8</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
